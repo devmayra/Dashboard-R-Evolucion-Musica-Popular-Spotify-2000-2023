@@ -11,8 +11,11 @@ La aplicación permite explorar la evolución temporal de las principales métri
 
 ```
 dashboard_spotify_R/
+├── assets/
+│   ├── preview1.png
+│   └── preview2.png
 ├── data/
-│   └──Best_Songs_on_Spotify_from_2000-2023.csv
+│   └── Best_Songs_on_Spotify_from_2000-2023.csv
 ├── global.R
 ├── server.R
 ├── ui.R
